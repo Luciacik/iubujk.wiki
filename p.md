@@ -22,4 +22,10 @@ obsahujuceParne :: String ->[[String]] -> [[String]]
  filter zoznamParnych xxs 
  where
  zoznamParnych xs = any (odd . length) xs
+
+radost :: String -> String
+radost x = helper [] x
+    where 
+        helper acc [] = acc ++ "Mhm, ou Yeah!"
+        helper acc (c:str) = helper (acc ++ (chr ((ord c)+1)):c:[]) str
  
