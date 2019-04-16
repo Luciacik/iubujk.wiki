@@ -28,4 +28,14 @@ radost x = helper [] x
     where 
         helper acc [] = acc ++ "Mhm, ou Yeah!"
         helper acc (c:str) = helper (acc ++ (chr ((ord c)+1)):c:[]) str
+
+
+
+  -- dvojprvkový zoznam píšeme radšej takto:
+  [x,y]
+  -- ako takto
+  x:y:[]
+  -- nie je to na dolámanie rúk síce, ale porovnajte nasledovné dva zápisy:
+  ((chr ((ord c)+1)):c:[])
+  [chr ((ord c)+1), c]
  
